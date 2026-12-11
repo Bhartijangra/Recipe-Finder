@@ -1,0 +1,152 @@
+
+.dark {
+    background-color: #212529;
+    color: white;
+}
+
+.dark .card {
+    background-color: #343a40;
+    color: white;
+}
+
+.dark input {
+    background-color: #343a40;
+    color: white;
+}
+
+/* Recipe Finder Navbar */
+
+.recipe-navbar {
+    background-color: #FFF8EC;
+    padding: 14px 0;
+    box-shadow: 0 3px 15px rgba(41, 75, 53, 0.12);
+}
+
+.recipe-navbar .navbar-brand {
+    color: #294B35;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.brand-icon {
+    background-color: #D94B35;
+    padding: 8px;
+    border-radius: 12px;
+    margin-right: 6px;
+}
+
+.recipe-navbar .nav-link {
+    color: #294B35;
+    font-weight: 600;
+    padding: 10px 18px !important;
+    margin: 4px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.recipe-navbar .nav-link:hover {
+    background-color: #FCE2D8;
+    color: #D94B35;
+    transform: translateY(-2px);
+}
+
+/* Selected button */
+.recipe-navbar .nav-link.active {
+    background-color: #D94B35;
+    color: white;
+}
+
+.theme-button {
+    background-color: #294B35;
+    color: white;
+    border-radius: 25px;
+    padding: 9px 18px;
+    border: none;
+}
+
+.theme-button:hover {
+    background-color: #3D6849;
+    color: white;
+}
+
+/* Search Section */
+
+.search-section {
+    background-color: #FFFFFF;
+    padding: 30px 0;
+    margin: 15px auto 35px;
+}
+
+.search-tag {
+    display: inline-block;
+    color: #D94B35;
+    background-color: #FCE8DF;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.search-section h1 {
+    color: #294B35;
+    font-size: 38px;
+    font-weight: 750;
+    margin-bottom: 10px;
+}
+
+.search-section p {
+    color: #756B5E;
+    font-size: 16px;
+    margin-bottom: 22px;
+}
+.search-box {
+    display: flex;
+    align-items: center;
+    max-width: 100%;
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5E5;
+    border-radius: 12px;
+    padding: 7px 10px;
+    box-shadow: 0 4px 15px rgba(41, 75, 53, 0.07);
+}
+
+.search-icon {
+    padding: 0 10px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    padding: 12px 5px;
+    font-size: 16px;
+}
+
+.search-box button {
+    background-color: #D94B35;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 9px;
+    padding: 12px 25px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.search-box button:hover {
+    background-color: #B83B29;
+}
+
+@media (max-width: 576px) {
+    .search-section h1 {
+        font-size: 28px;
+    }
+
+    .search-box button {
+        padding: 11px 16px;
+    }
+}
+
